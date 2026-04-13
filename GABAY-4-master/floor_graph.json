@@ -1,0 +1,642 @@
+{
+    "pathAccessRules": {
+        "path1": {
+            "transitionStairKeys": [
+                "west"
+            ],
+            "enforceTransitions": true
+        }
+    },
+    "entranceAccessRules": {
+    },
+    "entrances": [
+        {
+            "id": "entrance_main_1",
+            "label": "Main Entrance",
+            "type": "entrance",
+            "floor": 1,
+            "x": 950,
+            "y": 90,
+            "nearestPathId": "path2"
+        },
+        {
+            "id": "entrance_west_1",
+            "label": "West Entrance",
+            "type": "entrance",
+            "floor": 1,
+            "x": 70,
+            "y": 340,
+            "nearestPathId": "path1"
+        },
+        {
+            "id": "entrance_east_1",
+            "label": "East Entrance",
+            "type": "entrance",
+            "floor": 1,
+            "x": 1850,
+            "y": 215,
+            "nearestPathId": "path2"
+        }
+    ],
+    "rooms": {
+        "stair_west_1-1": {
+            "type": "stair",
+            "stairKey": "west",
+            "stairGroup": "west_1",
+            "label": "West Stair",
+            "doorPoints": [
+                {
+                    "x": 100,
+                    "y": 174,
+                    "nearestPathId": "path1"
+                }
+            ],
+            "nearestPathId": "path1",
+            "connectsTo": [
+                2
+            ],
+            "x": 165,
+            "y": 215
+        },
+        "stair_west_2-1": {
+            "type": "stair",
+            "stairKey": "west",
+            "stairGroup": "west_2",
+            "label": "West Stair",
+            "doorPoints": [
+                {
+                    "x": 470,
+                    "y": 270,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "connectsTo": [
+                2
+            ],
+            "x": 165,
+            "y": 215
+        },
+        "stair_master_1-1": {
+            "type": "stair",
+            "stairKey": "central",
+            "stairGroup": "master_1",
+            "label": "Central Stair",
+            "doorPoints": [
+                {
+                    "x": 887,
+                    "y": 165,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "connectsTo": [
+                2
+            ],
+            "x": 880,
+            "y": 130
+        },
+        "stair_master_2-1": {
+            "type": "stair",
+            "stairKey": "central",
+            "stairGroup": "master_2",
+            "label": "Central Stair",
+            "doorPoints": [
+                {
+                    "x": 1017,
+                    "y": 165,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "connectsTo": [
+                2
+            ],
+            "x": 880,
+            "y": 130
+        },
+        "stair_east_1-1": {
+            "type": "stair",
+            "stairKey": "east",
+            "stairGroup": "east_1",
+            "label": "East Stair",
+            "doorPoints": [
+                {
+                    "x": 1450,
+                    "y": 265,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "connectsTo": [
+                2,
+                3
+            ],
+            "x": 1685,
+            "y": 215
+        },
+        "stair_east_2-1": {
+            "type": "stair",
+            "stairKey": "east",
+            "stairGroup": "east_2",
+            "label": "East Stair",
+            "doorPoints": [
+                {
+                    "x": 1823,
+                    "y": 168,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "connectsTo": [
+                2,
+                3
+            ],
+            "x": 1685,
+            "y": 215
+        },
+        "room-1-1": {
+            "doorPoints": [
+                {
+                    "x": 130,
+                    "y": 85
+                }
+            ],
+            "nearestPathId": "path1",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-2-1": {
+            "doorPoints": [
+                {
+                    "x": 135,
+                    "y": 255
+                }
+            ],
+            "nearestPathId": "path1",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-3-1": {
+            "doorPoints": [
+                {
+                    "x": 185,
+                    "y": 370
+                }
+            ],
+            "nearestPathId": "path1",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-4-1": {
+            "doorPoints": [
+                {
+                    "x": 217,
+                    "y": 370
+                }
+            ],
+            "nearestPathId": "path1",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-5-1": {
+            "doorPoints": [
+                {
+                    "x": 244,
+                    "y": 345
+                }
+            ],
+            "nearestPathId": "path1",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-6-1": {
+            "doorPoints": [
+                {
+                    "x": 303,
+                    "y": 215
+                },
+                {
+                    "x": 190,
+                    "y": 215,
+                    "nearestPathId": "path1"
+                }
+            ],
+            "nearestPathId": "path1",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-7-1": {
+            "doorPoints": [
+                {
+                    "x": 615,
+                    "y": 255,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-8-1": {
+            "doorPoints": [
+                {
+                    "x": 770,
+                    "y": 185,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-9-1": {
+            "doorPoints": [
+                {
+                    "x": 829,
+                    "y": 130,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-11-1": {
+            "doorPoints": [
+                {
+                    "x": 1068,
+                    "y": 130,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-12-1": {
+            "doorPoints": [
+                {
+                    "x": 835,
+                    "y": 253,
+                    "nearestPathId": "path2"
+                },
+                {
+                    "x": 1027,
+                    "y": 218,
+                    "nearestPathId": "path2"
+                },
+                {
+                    "x": 1185,
+                    "y": 253,
+                    "nearestPathId": "path2"
+                },
+                {
+                    "x": 1419,
+                    "y": 250,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-13-1": {
+            "doorPoints": [
+                {
+                    "x": 1557,
+                    "y": 185,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-14-1": {
+            "doorPoints": [
+                {
+                    "x": 1778,
+                    "y": 253,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-15-1": {
+            "doorPoints": [
+                {
+                    "x": 1751,
+                    "y": 109,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        },
+        "room-16-1": {
+            "doorPoints": [
+                {
+                    "x": 1780,
+                    "y": 89,
+                    "nearestPathId": "path2"
+                }
+            ],
+            "nearestPathId": "path2",
+            "style": {
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 8,
+                    "color": "blue",
+                    "hoverColor": "#FF4444"
+                }
+            }
+        }
+    },
+    "walkablePaths": [
+        {
+            "id": "path1",
+            "style": {
+                "color": "#4CAF50",
+                "width": 3,
+                "opacity": 0.8000000000000000444089209850062616169452667236328125,
+                "highlight": true,
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 6,
+                    "color": "#4CAF50",
+                    "hoverColor": "#FF4444",
+                    "strokeColor": "#000",
+                    "strokeWidth": 1
+                }
+            },
+            "pathPoints": [
+                {
+                    "x": 130,
+                    "y": 110
+                },
+                {
+                    "x": 130,
+                    "y": 175,
+                    "isPano": true
+                },
+                {
+                    "x": 165,
+                    "y": 175,
+                    "isPano": true
+                },
+                {
+                    "x": 165,
+                    "y": 215
+                },
+                {
+                    "x": 165,
+                    "y": 255,
+                    "isPano": true
+                },
+                {
+                    "x": 165,
+                    "y": 340,
+                    "isPano": true,
+                    "panoImage": "pano_path1_5_1763538306_691d75822ccc5.jpg",
+                    "panoTitle": "ICTD",
+                    "panoDescription": null
+                },
+                {
+                    "x": 185,
+                    "y": 340
+                },
+                {
+                    "x": 220,
+                    "y": 340,
+                    "isPano": true
+                },
+                {
+                    "x": 100,
+                    "y": 340,
+                    "isPano": true,
+                    "isIntersection": true,
+                    "panoImage": "pano_path1_8_1763538536_691d766817a8c.jpg",
+                    "panoTitle": "SP Staff",
+                    "panoDescription": null
+                }
+            ]
+        },
+        {
+            "id": "path2",
+            "style": {
+                "color": "#4CAF50",
+                "width": 3,
+                "opacity": 0.8000000000000000444089209850062616169452667236328125,
+                "highlight": true,
+                "pointMarker": {
+                    "type": "circle",
+                    "radius": 6,
+                    "color": "#4CAF50",
+                    "hoverColor": "#FF4444",
+                    "strokeColor": "#000",
+                    "strokeWidth": 1
+                }
+            },
+            "pathPoints": [
+                {
+                    "x": 467,
+                    "y": 220,
+                    "isPano": true,
+                    "panoImage": "pano_path2_0_1763662577_691f5af169cee.jpg",
+                    "panoTitle": "asd",
+                    "panoDescription": "asd"
+                },
+                {
+                    "x": 615,
+                    "y": 220,
+                    "isPano": true
+                },
+                {
+                    "x": 770,
+                    "y": 220,
+                    "isPano": true
+                },
+                {
+                    "x": 835,
+                    "y": 220
+                },
+                {
+                    "x": 850,
+                    "y": 220,
+                    "isPano": true
+                },
+                {
+                    "x": 851,
+                    "y": 130,
+                    "isPano": true
+                },
+                {
+                    "x": 880,
+                    "y": 130,
+                    "isPano": true
+                },
+                {
+                    "x": 950,
+                    "y": 130,
+                    "isPano": true
+                },
+                {
+                    "x": 1017,
+                    "y": 130,
+                    "isPano": true
+                },
+                {
+                    "x": 1047,
+                    "y": 130,
+                    "isPano": true
+                },
+                {
+                    "x": 1047,
+                    "y": 215,
+                    "isPano": true
+                },
+                {
+                    "x": 1084,
+                    "y": 215,
+                    "isPano": true,
+                    "panoImage": "pano_path2_11_1762616197_690f6385b6646.png",
+                    "panoTitle": "asdsad",
+                    "panoDescription": "dasdasdasd"
+                },
+                {
+                    "x": 1184,
+                    "y": 215,
+                    "isPano": true
+                },
+                {
+                    "x": 1313,
+                    "y": 215,
+                    "isPano": true
+                },
+                {
+                    "x": 1419,
+                    "y": 215,
+                    "isPano": true
+                },
+                {
+                    "x": 1449,
+                    "y": 215,
+                    "isPano": true
+                },
+                {
+                    "x": 1557,
+                    "y": 215,
+                    "isPano": true
+                },
+                {
+                    "x": 1685,
+                    "y": 215,
+                    "isPano": true
+                },
+                {
+                    "x": 1778,
+                    "y": 215,
+                    "isPano": true
+                },
+                {
+                    "x": 1778,
+                    "y": 170,
+                    "isPano": true
+                },
+                {
+                    "x": 1778,
+                    "y": 110,
+                    "isPano": true
+                }
+            ]
+        }
+    ]
+}
